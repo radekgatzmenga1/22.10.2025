@@ -1,0 +1,26 @@
+body,html{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.wrapper{
+    background-color: yellow;
+    width: 100;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+.kwadrat{
+    background-color: red;
+    width: calc(25% - 40px);
+    height: 120px;
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.kwadrat h1{
+    margin: 0;
+    width: fit-content;
+}
